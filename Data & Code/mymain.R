@@ -1,1 +1,83 @@
-IyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIw0KIyBMb2FkIGxpYnJhcmllcw0KbGlicmFyeShwUk9DKQ0KbGlicmFyeShzdG9wd29yZHMpDQpsaWJyYXJ5KHRleHQydmVjKQ0KbGlicmFyeShnbG1uZXQpDQoNCiMgTG9hZCB5b3VyIHZvY2FidWxhcnkgYW5kIHRyYWluaW5nIGRhdGENCiMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMNCm15dm9jYWIgPC0gc2NhbihmaWxlID0gIm15dm9jYWIudHh0Iiwgd2hhdCA9IGNoYXJhY3RlcigpKQ0KdHJhaW4gPC0gcmVhZC50YWJsZSgidHJhaW4udHN2Iiwgc3RyaW5nc0FzRmFjdG9ycyA9IEZBTFNFLA0KICAgICAgICAgICAgICAgICAgICBoZWFkZXIgPSBUUlVFKQ0KDQojIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjDQojIFRyYWluIGEgYmluYXJ5IGNsYXNzaWZpY2F0aW9uIG1vZGVsDQojIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjDQoNCiNyZWNvcmQgcHJvY2Vzc2luZyBzdGFydCB0aW1lDQpzdGFydF90aW1lIDwtIFN5cy50aW1lKCkNCg0KIyBsb2FkIGFuZCBwcmUtcHJvY2VzcyB0cmFpbmluZyBkYXRhDQoNCnRyYWluJHJldmlldyA8LSBnc3ViKCc8Lio/PicsICcgJywgdHJhaW4kcmV2aWV3KQ0KDQpzdG9wX3dvcmRzIDwtIHN0b3B3b3JkcygiZW4iKQ0KDQppdF90cmFpbiA9IGl0b2tlbih0cmFpbiRyZXZpZXcsDQogICAgICAgICAgICAgICAgICBpZHMgPSB0cmFpbiRpZCwNCiAgICAgICAgICAgICAgICAgIHByZXByb2Nlc3NvciA9IHRvbG93ZXIsDQogICAgICAgICAgICAgICAgICB0b2tlbml6ZXIgPSB3b3JkX3Rva2VuaXplcikNCnZlY3Rvcml6ZXIgPC0gdm9jYWJfdmVjdG9yaXplcihjcmVhdGVfdm9jYWJ1bGFyeShteXZvY2FiLCBuZ3JhbSA9IGMoMUwsIDJMKSkpDQpkdG1fdHJhaW4gPSBjcmVhdGVfZHRtKGl0X3RyYWluLCB2ZWN0b3JpemVyKQ0KDQojIyMjIGZpdCBsYXNzbyBsb2dpc3RpYyByZWdyZXNzaW9uIG1vZGVsDQoNCnRtcGZpdCA9IGdsbW5ldCh4ID0gZHRtX3RyYWluLA0KICAgICAgICAgICAgICAgIHkgPSB0cmFpbiRzZW50aW1lbnQsIA0KICAgICAgICAgICAgICAgIGFscGhhID0gMSwNCiAgICAgICAgICAgICAgICBmYW1pbHkgPSAiYmlub21pYWwiKQ0KDQojIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjDQojIExvYWQgdGVzdCBkYXRhLCBhbmQgDQojIENvbXB1dGUgcHJlZGljdGlvbg0KIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIw0KDQojIGxvYWQgdGVzdCBkYXRhDQp0ZXN0IDwtIHJlYWQudGFibGUoInRlc3QudHN2Iiwgc3RyaW5nc0FzRmFjdG9ycyA9IEZBTFNFLA0KICAgICAgICAgICAgICAgICAgIGhlYWRlciA9IFRSVUUpDQoNCiMgcHJlLXByb2Nlc3MgdGVzdCBkYXRhDQp0ZXN0JHJldmlldyA8LSBnc3ViKCc8Lio/PicsICcgJywgdGVzdCRyZXZpZXcpDQoNCiMgcmVtb3ZlIHdvcmRzDQpzdG9wX3dvcmRzIDwtIHN0b3B3b3JkcygiZW4iKQ0KDQojY3JlYXRlIGl0ZXJhdG9yDQppdF90ZXN0ID0gaXRva2VuKHRlc3QkcmV2aWV3LA0KICAgICAgICAgICAgICAgICBpZHMgPSB0ZXN0JGlkLA0KICAgICAgICAgICAgICAgICBwcmVwcm9jZXNzb3IgPSB0b2xvd2VyLA0KICAgICAgICAgICAgICAgICB0b2tlbml6ZXIgPSB3b3JkX3Rva2VuaXplcikNCg0KIyBjcmVhdGUgRG9jdW1lbnQgVGVybSBNYXRyaXgNCnRlc3QgPSBjcmVhdGVfZHRtKGl0X3Rlc3QsIHZlY3Rvcml6ZXIpDQoNCiNwcmVkaWN0IHNlbnRpbWVudCB1c2luZyB0aGUgc21hbGxlc3QgbGFtYmRhIGluIHRoZSBnbG1uZXQgb2JqZWN0DQpwcmVkIDwtIHByZWRpY3QodG1wZml0LCB0eXBlID0gInJlc3BvbnNlIiwgbmV3eCA9IHRlc3QsIHM9bWluKHRtcGZpdCRsYW1iZGEpKSANCiMgbmVlZCB0byB1c2UgbGFtYmRhLm1pbiBoZXJlDQoNCg0KIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIw0KIyBTdG9yZSB5b3VyIHByZWRpY3Rpb24gZm9yIHRlc3QgZGF0YSBpbiBhIGRhdGEgZnJhbWUNCiMgIm91dHB1dCI6IGNvbCAxIGlzIHRlc3QkaWQNCiMgICAgICAgICAgIGNvbCAyIGlzIHRoZSBwcmVkaWN0ZWQgcHJvYnMNCiMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMNCg0KbmV3cHJlZCA8LSBkYXRhLmZyYW1lKGlkID0gcm93Lm5hbWVzKHByZWQpLCBwcm9iID0gcHJlZFssMV0pDQoNCmVuZF90aW1lIDwtIFN5cy50aW1lKCkNCmVuZF90aW1lIC0gc3RhcnRfdGltZQ0KDQpvdXRwdXQgPC0gZGF0YS5mcmFtZShpZCA9IG5ld3ByZWQkaWQsIHByb2IgPSBuZXdwcmVkJHByb2IpDQp3cml0ZS50YWJsZShvdXRwdXQsIGZpbGUgPSAibXlzdWJtaXNzaW9uLnR4dCIsIA0KICAgICAgICAgICAgcm93Lm5hbWVzID0gRkFMU0UsIHNlcD0nXHQnKQ0K
+#####################################
+# Load libraries
+library(pROC)
+library(stopwords)
+library(text2vec)
+library(glmnet)
+
+# Load your vocabulary and training data
+#####################################
+myvocab <- scan(file = "myvocab.txt", what = character())
+train <- read.table("train.tsv", stringsAsFactors = FALSE,
+                    header = TRUE)
+
+#####################################
+# Train a binary classification model
+#####################################
+
+#record processing start time
+start_time <- Sys.time()
+
+# load and pre-process training data
+
+train$review <- gsub('<.*?>', ' ', train$review)
+
+stop_words <- stopwords("en")
+
+it_train = itoken(train$review,
+                  ids = train$id,
+                  preprocessor = tolower,
+                  tokenizer = word_tokenizer)
+vectorizer <- vocab_vectorizer(create_vocabulary(myvocab, ngram = c(1L, 2L)))
+dtm_train = create_dtm(it_train, vectorizer)
+
+#### fit lasso logistic regression model
+
+tmpfit = glmnet(x = dtm_train,
+                y = train$sentiment, 
+                alpha = 1,
+                family = "binomial")
+
+#####################################
+# Load test data, and 
+# Compute prediction
+#####################################
+
+# load test data
+test <- read.table("test.tsv", stringsAsFactors = FALSE,
+                   header = TRUE)
+
+# pre-process test data
+test$review <- gsub('<.*?>', ' ', test$review)
+
+# remove words
+stop_words <- stopwords("en")
+
+#create iterator
+it_test = itoken(test$review,
+                 ids = test$id,
+                 preprocessor = tolower,
+                 tokenizer = word_tokenizer)
+
+# create Document Term Matrix
+test = create_dtm(it_test, vectorizer)
+
+#predict sentiment using the smallest lambda in the glmnet object
+pred <- predict(tmpfit, type = "response", newx = test, s=min(tmpfit$lambda)) 
+# need to use lambda.min here
+
+
+#####################################
+# Store your prediction for test data in a data frame
+# "output": col 1 is test$id
+#           col 2 is the predicted probs
+#####################################
+
+newpred <- data.frame(id = row.names(pred), prob = pred[,1])
+
+end_time <- Sys.time()
+end_time - start_time
+
+output <- data.frame(id = newpred$id, prob = newpred$prob)
+write.table(output, file = "mysubmission.txt", 
+            row.names = FALSE, sep='\t')
