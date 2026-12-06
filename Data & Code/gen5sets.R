@@ -1,1 +1,31 @@
-IyBUaGlzIGZpbGUsIFtwcm9qZWN0M19zcGxpdHMuY3N2XSwgY29udGFpbnMgMjUsMDAwIHJvd3MgYW5kIDUgY29sdW1ucywgZWFjaCANCiMgY29sdW1uIGNvbnRhaW5pbmcgdGhlIDI1LDAwMCByb3ctbnVtYmVycyBvZiBhIHRlc3QgZGF0YS4NCiMgDQojIEdlbmVyYXRlIHRoZSA1IHNldHMgb2YgdHJhaW5pbmcvdGVzdCBzcGxpdHMgZnJvbSBwcm9qZWN0M19zcGxpdHMuY3N2IHdpdGggDQojIGVhY2ggc2V0ICgzIGZpbGVzOiB0cmFpbi50c3YsIHRlc3QudHN2LCB0ZXN0X3kudHN2KSBzdG9yZWQgaW4gYSBzdWJmb2xkZXIuDQoNCmRhdGEgPC0gcmVhZC50YWJsZSgiYWxsZGF0YS50c3YiLCBzdHJpbmdzQXNGYWN0b3JzID0gRkFMU0UsDQogICAgICAgICAgICAgICAgICAgaGVhZGVyID0gVFJVRSkNCnRlc3RJRHMgPC0gcmVhZC5jc3YoInByb2plY3QzX3NwbGl0cy5jc3YiLCBoZWFkZXIgPSBUUlVFKQ0KZm9yKGogaW4gMTo1KXsNCiAgZGlyLmNyZWF0ZShwYXN0ZSgic3BsaXRfIiwgaiwgc2VwPSIiKSkNCiAgdHJhaW4gPC0gZGF0YVstdGVzdElEc1ssal0sIGMoImlkIiwgInNlbnRpbWVudCIsICJyZXZpZXciKSBdDQogIHRlc3QgPC0gZGF0YVt0ZXN0SURzWyxqXSwgYygiaWQiLCAicmV2aWV3IildDQogIHRlc3QueSA8LSBkYXRhW3Rlc3RJRHNbLGpdLCBjKCJpZCIsICJzZW50aW1lbnQiLCAic2NvcmUiKV0NCiAgDQogIHRtcF9maWxlX25hbWUgPC0gcGFzdGUoInNwbGl0XyIsIGosICIvIiwgInRyYWluLnRzdiIsIHNlcD0iIikNCiAgd3JpdGUudGFibGUodHJhaW4sIGZpbGU9dG1wX2ZpbGVfbmFtZSwgDQogICAgICAgICAgICAgIHF1b3RlPVRSVUUsIA0KICAgICAgICAgICAgICByb3cubmFtZXMgPSBGQUxTRSwNCiAgICAgICAgICAgICAgc2VwPSdcdCcpDQogIHRtcF9maWxlX25hbWUgPC0gcGFzdGUoInNwbGl0XyIsIGosICIvIiwgInRlc3QudHN2Iiwgc2VwPSIiKQ0KICB3cml0ZS50YWJsZSh0ZXN0LCBmaWxlPXRtcF9maWxlX25hbWUsIA0KICAgICAgICAgICAgICBxdW90ZT1UUlVFLCANCiAgICAgICAgICAgICAgcm93Lm5hbWVzID0gRkFMU0UsDQogICAgICAgICAgICAgIHNlcD0nXHQnKQ0KICB0bXBfZmlsZV9uYW1lIDwtIHBhc3RlKCJzcGxpdF8iLCBqLCAiLyIsICJ0ZXN0X3kudHN2Iiwgc2VwPSIiKQ0KICB3cml0ZS50YWJsZSh0ZXN0LnksIGZpbGU9dG1wX2ZpbGVfbmFtZSwgDQogICAgICAgICAgICAgIHF1b3RlPVRSVUUsIA0KICAgICAgICAgICAgICByb3cubmFtZXMgPSBGQUxTRSwNCiAgICAgICAgICAgICAgc2VwPSdcdCcpDQp9DQo=
+# This file, [project3_splits.csv], contains 25,000 rows and 5 columns, each 
+# column containing the 25,000 row-numbers of a test data.
+# 
+# Generate the 5 sets of training/test splits from project3_splits.csv with 
+# each set (3 files: train.tsv, test.tsv, test_y.tsv) stored in a subfolder.
+
+data <- read.table("alldata.tsv", stringsAsFactors = FALSE,
+                   header = TRUE)
+testIDs <- read.csv("project3_splits.csv", header = TRUE)
+for(j in 1:5){
+  dir.create(paste("split_", j, sep=""))
+  train <- data[-testIDs[,j], c("id", "sentiment", "review") ]
+  test <- data[testIDs[,j], c("id", "review")]
+  test.y <- data[testIDs[,j], c("id", "sentiment", "score")]
+  
+  tmp_file_name <- paste("split_", j, "/", "train.tsv", sep="")
+  write.table(train, file=tmp_file_name, 
+              quote=TRUE, 
+              row.names = FALSE,
+              sep='\t')
+  tmp_file_name <- paste("split_", j, "/", "test.tsv", sep="")
+  write.table(test, file=tmp_file_name, 
+              quote=TRUE, 
+              row.names = FALSE,
+              sep='\t')
+  tmp_file_name <- paste("split_", j, "/", "test_y.tsv", sep="")
+  write.table(test.y, file=tmp_file_name, 
+              quote=TRUE, 
+              row.names = FALSE,
+              sep='\t')
+}

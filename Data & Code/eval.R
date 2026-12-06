@@ -1,1 +1,9 @@
-bGlicmFyeShwUk9DKQpzZXR3ZCgifi9Ecm9wYm94L01TQ1MtRFMvQXNzaWdubWVudHMvUDNfcHJvamVjdCIpCnNvdXJjZSgibXltYWluLlIiKQojIG1vdmUgInRlc3RfeS50c3YiIHRvIHRoaXMgZGlyZWN0b3J5CnRlc3QueSA8LSByZWFkLnRhYmxlKCJ0ZXN0X3kudHN2IiwgaGVhZGVyID0gVFJVRSkKcHJlZCA8LSByZWFkLnRhYmxlKCJteXN1Ym1pc3Npb24udHh0IiwgaGVhZGVyID0gVFJVRSkKcHJlZCA8LSBtZXJnZShwcmVkLCB0ZXN0LnksIGJ5PSJpZCIpCnJvY19vYmogPC0gcm9jKHByZWQkc2VudGltZW50LCBwcmVkJHByb2IpCnBST0M6OmF1Yyhyb2Nfb2JqKQ==
+library(pROC)
+setwd("~/Dropbox/MSCS-DS/Assignments/P3_project")
+source("mymain.R")
+# move "test_y.tsv" to this directory
+test.y <- read.table("test_y.tsv", header = TRUE)
+pred <- read.table("mysubmission.txt", header = TRUE)
+pred <- merge(pred, test.y, by="id")
+roc_obj <- roc(pred$sentiment, pred$prob)
+pROC::auc(roc_obj)
