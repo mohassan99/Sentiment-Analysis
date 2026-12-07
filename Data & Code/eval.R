@@ -1,5 +1,5 @@
 library(pROC)
-setwd("~/Dropbox/MSCS-DS/Assignments/P3_project")
+# Run from the folder containing mymain.R, train.tsv, test.tsv and test_y.tsv
 source("mymain.R")
 # move "test_y.tsv" to this directory
 test.y <- read.table("test_y.tsv", header = TRUE)
