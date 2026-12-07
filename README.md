@@ -1,53 +1,51 @@
 # Movie Review Sentiment Analysis
 
-**Term:** Fall 2022  
-**Author:** Mohammad Hassanpour (`mohassan99`)
+**Team:** Mohammad Hassanpour ([@mohassan99](https://github.com/mohassan99)) · Jason Young · Unnati Narang (Fall 2022)
 
 ---
 
 ## Overview
 
-Built a binary sentiment classifier for IMDB movie reviews using **Lasso logistic regression** on a bag-of-words representation. The core challenge was vocabulary design: constructing a compact, predictive feature set from 50,000 reviews that generalizes to held-out data under a vocabulary size constraint.
+Binary sentiment classifier for 50,000 IMDB movie reviews using **lasso logistic regression** on a bag-of-words document-term matrix (DTM). The main work is building a compact vocabulary (under 1,000 terms) that still separates positive from negative reviews.
 
-Key results:
-- Vocabulary pruned from raw token space to a high-signal subset using TF-IDF filtering and stop-word removal
-- Lasso logistic regression (via `glmnet`) used for simultaneous feature selection and classification
-- AUC evaluated on held-out test splits; model tuned via cross-validation on λ
-
----
-
-## Repository Structure
-
-```
-├── Data & Code/
-│   ├── buildVocab.html              # Vocabulary construction notebook (rendered)
-│   ├── Report - Project 3.pdf       # Final project report
-│   ├── buildVocab.Rmd               # Vocabulary construction source
-│   ├── mymain.R                     # Main prediction script
-│   ├── eval.R                       # Evaluation script
-│   ├── gen5sets.R                   # 5-fold split generator
-│   └── myvocab.txt                  # Final pruned vocabulary
-└── README.md
-```
+**Result:** area under the ROC curve (AUC) of 0.961–0.966 across five train/test splits, with run times under 3 minutes per split.
 
 ---
 
 ## Methods
 
-### Vocabulary Construction (`buildVocab`)
-- Tokenized 25,000 training reviews using `tm` package
-- Applied lowercasing, punctuation removal, stop-word filtering, and stemming
-- Pruned by document frequency bounds to eliminate rare/ubiquitous tokens
-- Final vocabulary: ≤ 2,000 terms selected for maximum discriminative signal
+### Vocabulary construction (`buildVocab.Rmd`)
+- Strip HTML tags, lowercase and tokenize all reviews with `text2vec`; remove English stop words.
+- Build 1- to 4-word n-grams, then prune: at least 10 occurrences, in at least 0.1% and at most 80% of reviews.
+- Fit a lasso logistic regression (`glmnet`, `alpha = 1`) on the full DTM and keep the terms with non-zero coefficients at the largest model with fewer than 1,000 terms. The result, 915 terms, is saved to `myvocab.txt`.
 
-### Sentiment Classification (`mymain.R`)
-- Constructed Document-Term Matrix (DTM) from pruned vocabulary
-- Fitted Lasso logistic regression (`glmnet`, `family = "binomial"`) with 10-fold CV
-- Optimal λ selected by cross-validated AUC
-- Final model achieves competitive AUC on IMDB held-out test set
+### Classification (`mymain.R`)
+- Build training and test DTMs over the saved vocabulary (unigrams and bigrams).
+- Fit lasso logistic regression on the training DTM and predict test-review probabilities at the smallest λ on the fitted path.
+- Write predictions to `mysubmission.txt`.
+
+### Evaluation
+- `gen5sets.R` builds the five train/test splits; `eval.R` scores predictions by AUC with `pROC`.
 
 ---
 
-## Tech Stack
+## Repository structure
 
-`R` · `glmnet` · `tm` · `SnowballC` · `pROC` · `Matrix`
+```
+├── Data & Code/
+│   ├── buildVocab.Rmd / .html / .md   # Vocabulary construction (source and rendered)
+│   ├── myvocab.txt                    # Final 915-term vocabulary
+│   ├── mymain.R                       # Train and predict
+│   ├── gen5sets.R                     # Five train/test splits
+│   ├── eval.R                         # AUC evaluation
+│   └── Report - Project 3.pdf         # Team report
+└── README.md
+```
+
+Review data is not included.
+
+---
+
+## Tech stack
+
+`R` · `text2vec` · `glmnet` · `stopwords` · `slam` · `pROC`
