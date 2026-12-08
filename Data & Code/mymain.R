@@ -28,7 +28,7 @@ it_train = itoken(train$review,
                   ids = train$id,
                   preprocessor = tolower,
                   tokenizer = word_tokenizer)
-vectorizer <- vocab_vectorizer(create_vocabulary(myvocab, ngram = c(1L, 2L)))
+vectorizer <- vocab_vectorizer(create_vocabulary(myvocab, ngram = c(1L, 3L)))
 dtm_train = create_dtm(it_train, vectorizer)
 
 #### fit lasso logistic regression model

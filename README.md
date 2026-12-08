@@ -20,7 +20,7 @@ Binary sentiment classifier for 50,000 IMDB movie reviews using **lasso logistic
 - Fit a lasso logistic regression (`glmnet`, `alpha = 1`) on the full DTM and keep the terms with non-zero coefficients at the largest model with fewer than 1,000 terms. The result, 915 terms, is saved to `myvocab.txt`.
 
 ### Classification (`mymain.R`)
-- Build training and test DTMs over the saved vocabulary (unigrams and bigrams).
+- Build training and test DTMs over the saved vocabulary (terms of one to three words, matching the 915-term list).
 - Fit lasso logistic regression on the training DTM and predict test-review probabilities at the smallest λ on the fitted path.
 - Write predictions to `mysubmission.txt`.
 
